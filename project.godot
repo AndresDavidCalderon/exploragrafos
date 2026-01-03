@@ -12,7 +12,7 @@ config_version=5
 
 config/name="exploragrafos"
 run/main_scene="uid://bh0bqya2jla5j"
-config/features=PackedStringArray("4.4", "Mobile")
+config/features=PackedStringArray("4.5", "Mobile")
 boot_splash/bg_color=Color(0, 0, 0, 1)
 boot_splash/image="uid://ddlc7y5p3m8c3"
 config/icon="uid://stcdqhs8ynks"
@@ -24,9 +24,10 @@ Globals="*res://globals.gd"
 
 [display]
 
-window/size/viewport_width=900
-window/size/viewport_height=900
-window/handheld/orientation=6
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="viewport"
+window/stretch/aspect="keep_width"
 
 [editor_plugins]
 
